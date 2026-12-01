@@ -1,0 +1,13 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local workflow data
+tasks.json
+
+# Environment variables
+.env
+.venv/
+env/
+venv/
