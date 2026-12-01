@@ -6,15 +6,22 @@ Key Features
  * High Performance: Optimized for fast and reliable execution.
  * Easy Integration: Effortlessly connects with your existing setup.
 ## Installation
+
 Clone the repository and navigate to the project directory:
+
 ```bash
 git clone [https://github.com/hamzakambho623-hash/My-awesome-Tool.git](https://github.com/hamzakambho623-hash/My-awesome-Tool.git)
 cd My-awesome-Tool
-# Add installation commands here
+pip install -r requirements.txt
+```
 
-Usage
-Provide a quick example of how to run your tool:
-# Add usage example here
+## Usage
+
+To run the tool, use the following command:
+
+```bash
+python main.py
+```
 
 License
 Distributed under the MIT License. See LICENSE for more information.
