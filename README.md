@@ -5,10 +5,11 @@ Key Features
  * Streamlined Interface: Clean and intuitive design.
  * High Performance: Optimized for fast and reliable execution.
  * Easy Integration: Effortlessly connects with your existing setup.
-Installation
-Clone the repository and install the dependencies:
-git clone https://github.com/yourusername/My-Awesome-Tool.git
-cd My-Awesome-Tool
+## Installation
+Clone the repository and navigate to the project directory:
+```bash
+git clone [https://github.com/hamzakambho623-hash/My-awesome-Tool.git](https://github.com/hamzakambho623-hash/My-awesome-Tool.git)
+cd My-awesome-Tool
 # Add installation commands here
 
 Usage
